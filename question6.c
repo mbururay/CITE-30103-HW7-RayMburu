@@ -19,8 +19,8 @@ int main() {
     
     float avg = (float)sum / n;
     
-    printf("Sum: %d\n", sum);
-    printf("Average: %.2f\n", avg);
+    printf("sum: %d\n", sum);
+    printf("average: %.2f\n", avg);
     
     return 0;
 }
